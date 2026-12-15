@@ -1,6 +1,6 @@
 cask "codevisor" do
-  version "0.1.118"
-  sha256 "96b1d26c48988c1c3d43b54d67c9ebdeebbef1279a0ca01c28b3df771bf23d91"
+  version "0.1.119"
+  sha256 "0266dfd636055bcade528f00f8d525cab5b98e9b11262a535f552513bccdf24c"
 
   url "https://github.com/851-labs/codevisor/releases/download/v#{version}/Codevisor-macOS-arm64.zip"
   name "Codevisor"

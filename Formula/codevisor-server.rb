@@ -1,20 +1,20 @@
 class CodevisorServer < Formula
   desc "Local and remote Codevisor ACP server"
   homepage "https://github.com/851-labs/codevisor"
-  version "0.1.118"
+  version "0.1.119"
 
   if OS.mac? && Hardware::CPU.arm?
     url "https://github.com/851-labs/codevisor/releases/download/v#{version}/codevisor-server-darwin-arm64.tar.gz"
-    sha256 "d4c4a9b178a066017aec2b561b0ee238befaf2fde1902e736a47b3af5c68844f"
+    sha256 "66cd916f260f70a0adbf6a20ddda93b98ff8bd057e064ef945d702ee54179426"
   elsif OS.mac? && Hardware::CPU.intel?
     url "https://github.com/851-labs/codevisor/releases/download/v#{version}/codevisor-server-darwin-x64.tar.gz"
-    sha256 "90561f64a99c8e7e185a1573215f758619c34b946cb93104d243142c20e982c9"
+    sha256 "bb1a437788ea81b9e27814d93ac45e3c40c2ad3ef1f8570c5a10fba2e3bbe51a"
   elsif OS.linux? && Hardware::CPU.arm?
     url "https://github.com/851-labs/codevisor/releases/download/v#{version}/codevisor-server-linux-arm64.tar.gz"
-    sha256 "d12631a1b1b0eeb7ada7055cfc9957bdd7b4b84ac02d6e1f85d7526e06e41aeb"
+    sha256 "5cdc7bf2cf62d2228d8b6e303d24b3a4fe255662f6ddceb12f551fb2ad1493f6"
   elsif OS.linux? && Hardware::CPU.intel?
     url "https://github.com/851-labs/codevisor/releases/download/v#{version}/codevisor-server-linux-x64.tar.gz"
-    sha256 "d2b23fec4b1d6f9bb516185c15ecb763a80506ac35aa75fdd5d7876a0c4aef54"
+    sha256 "9c9ae9edf823134fef1320270b9872105d22b36625cc62b7f8f7943033dfc9c5"
   else
     odie "No Codevisor server archive is available for this platform. Supported targets: darwin-arm64, darwin-x64, linux-arm64, linux-x64"
   end
